@@ -18,7 +18,7 @@
 
 Edita “/tmp/webappCreator/manifest.json”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
-_**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “manifest.json”. Preferiblemente bajo el código front-end **en qml**._
+_**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “manifest.json”._
 
 
 
@@ -61,7 +61,7 @@ _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la
 
 Edita “/tmp/webappCreator/**name**.apparmor”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
-_**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.apparmor”. Preferiblemente bajo el código front-end **en qml**._
+_**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.apparmor”._
 
 
 
@@ -110,7 +110,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
 Edita “/tmp/webappCreator/**name**.desktop”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
-_**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.desktop”. Preferiblemente bajo el código front-end **en qml**._
+_**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.desktop”._
 
 
 
@@ -146,8 +146,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
 Edita “/tmp/webappCreator/config.js”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
-_**NO crea el fichero** “config.js”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “config.js”. Preferiblemente bajo el código front-end **en qml**._
-
+_**NO crea el fichero** “config.js”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “config.js”._
 
 
 ## qmlEdit
@@ -162,4 +161,29 @@ _**NO crea el fichero** “config.js”. Se ha de crear una conexión con la lin
 
 Edita todos los ficheros contenidos en el directorio “/tmp/webappCreator/qml”. Todos los parametros anteriormente mencionados se incluyen tan solo en el archivo “Main.qml”. El resto de archivos no necesita nunguna edición especial de momento.
 
-_**NO crea NINGUNO de los anteriores ficheros**. Se ha de crear una conexión con la linea de comandos para **crear tanto los directorios necesarios** webappCreator, **como los archivos correspondientes**. Todo ello, preferiblemente bajo el código front-end **en qml**._
+_**NO crea NINGUNO de los anteriores ficheros**. Se ha de crear una conexión con la linea de comandos para **crear tanto los directorios necesarios** webappCreator, **como los archivos correspondientes**._
+
+
+## createFiles
+
+### Parametros requeridos:
+
+  - **name**. Nombre del paquete. Siempre en minúsculas y excluyendo “com.ubuntu.” al inicio del propio nombre.
+
+  - **ogra**. Booleano que en caso afirmativo creará los archivos necesarios para una webapp de Ogra Container. En caso negativo, procederá a escribir archivos una webapp típica.
+
+### Efecto actual:
+
+Crea todos los archivos y carpetas necesarios para la creación de la webapp. Son **archivos vacios**, a excepción de _Click.wav_ y _.excludes_. Se almacenan bajo `/temp`, por lo que son **archivos temporales**.
+
+
+## genClick
+
+### Parametros requeridos:
+
+ _ninguno_
+
+
+### Efecto actual:
+
+Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena bajo `/tmp/webappCreator`.
