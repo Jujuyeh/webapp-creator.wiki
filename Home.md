@@ -1,1 +1,1 @@
-Welcome to the webapp-creator wiki!
+Welcome to the Webapp Creator wiki!
