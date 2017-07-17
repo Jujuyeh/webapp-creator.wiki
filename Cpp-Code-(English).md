@@ -24,32 +24,32 @@ _**IT DOES NOT create** the "manifest.json" **file**. A connection to the comman
 ### Required data:
 
   - **groups** . Trigger table for permissions. Its activation is validated by matching its corresponding table component to 1 (eg. groups[9] = 1 activates history permissions). They are organized alphabetically:
-    - groups[0]. Accounts
-    - groups[1]. Audio
-    - groups[2]. Calendar
-    - groups[3]. Camera
-    - groups[4]. Connectivity
-    - groups[5]. Contacts
-    - groups[6]. Content_exchange
-    - groups[7]. Content_exchange_source
-    - groups[8]. Debug
-    - groups[9]. History
-    - groups[10]. In-app-purchases
-    - groups[11]. Keep-display-on
-    - groups[12]. Location
-    - groups[13]. Microphone
-    - groups[14]. Music_files
-    - groups[15]. Music_files_read
-    - groups[16]. Networking
-    - groups[17]. Picture_files
-    - groups[18]. Picture_files_read
-    - groups[19]. Push_notification_client
-    - groups[20]. Sensors
-    - groups[21]. Usermetrics
+    - groups[0]. accounts
+    - groups[1]. audio
+    - groups[2]. calendar
+    - groups[3]. camera
+    - groups[4]. connectivity
+    - groups[5]. contacts
+    - groups[6]. content_exchange
+    - groups[7]. content_exchange_source
+    - groups[8]. debug
+    - groups[9]. history
+    - groups[10]. in-app-purchases
+    - groups[11]. keep-display-on
+    - groups[12]. location
+    - groups[13]. microphone
+    - groups[14]. music_files
+    - groups[15]. music_files_read
+    - groups[16]. networking
+    - groups[17]. picture_files
+    - groups[18]. picture_files_read
+    - groups[19]. push_notification_client
+    - groups[20]. sensors
+    - groups[21]. usermetrics
     - groups[22]. video
-    - groups[23]. Video_files
-    - groups[24]. Video_files_read
-    - groups[25]. Webview 
+    - groups[23]. video_files
+    - groups[24]. video_files_read
+    - groups[25]. webview 
 
     - **name**. Package name. Always in lowercase and excluding "com.ubuntu." at the beginning of the name.
 
@@ -85,9 +85,10 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
   - **subUrl1**, **subUrl2** and **subUrl3**. These are other URLs to which the webapp can access.
 
   - **urls**. Activation vector for subURLs. Its activation is validated by equating its vector component corresponding to 1 (eg. Urls[1]=1 active subUrl2). They follow this order:
-    - urls[0]. SubUrl1
-    - urls[1]. SubUrl2
-    - urls[2]. SubUrl3 
+
+    - urls[0]. subUrl1
+    - urls[1]. subUrl2
+    - urls[2]. subUrl3 
 
   - **PROVIDER**. Provider for managing Ubuntu ONE accounts. Specified by the user if the `--accountProvider` argument is being used.
 
@@ -117,9 +118,10 @@ _**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the com
   - **subUrl1**, **subUrl2** and **subUrl3**. These are other URLs to which the webapp can access.
 
   - **urls**. Activation vector for subURLs. Its activation is validated by equating its vector component corresponding to 1 (eg. Urls[1]=1 active subUrl2). They follow this order:
-    - urls[0]. SubUrl1
-    - urls[1]. SubUrl2
-    - urls[2]. SubUrl3 
+
+    - urls[0]. subUrl1
+    - urls[1]. subUrl2
+    - urls[2]. subUrl3 
 
   - **hapticLinks**. Boolean that, if true, enables the "haptic" or "tactile" environments.
 
