@@ -14,6 +14,8 @@
 
   - **maint**. Developer or maintainer of the webapp. 
 
+  - **ogra**. Boolean. If true, it will write an Ogra Container "manifest.json" file. If false, it will write the "manifest.json" file of a typical webapp. 
+
 ### Current effect:
 
 It edits "/tmp/webappCreator/manifest.json", entering all the parameters mentioned above in their respective fields.
