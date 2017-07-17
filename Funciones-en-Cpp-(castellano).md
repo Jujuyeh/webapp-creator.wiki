@@ -14,6 +14,9 @@
 
   - **maint**. Desarrollador o mantenedor de la webapp.
 
+  - **ogra**. Booleano que en caso afirmativo escribirá un archivo “manifest.json” de Ogra Container. En caso negativo, procederá a escribir el archivo “manifest.json” de una webapp típica.
+
+
 ### Efecto actual:
 
 Edita “/tmp/webappCreator/manifest.json”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
