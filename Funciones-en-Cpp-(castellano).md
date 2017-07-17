@@ -92,7 +92,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
   - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp.
 
-  - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orgen:
+  - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orden:
 
     - urls[0]. subUrl1
     - urls[1]. subUrl2
@@ -126,7 +126,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
   - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp.
 
- - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orgen:
+ - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orden:
 
     - urls[0]. subUrl1
     - urls[1]. subUrl2
