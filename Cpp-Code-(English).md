@@ -149,7 +149,7 @@ _**IT DOES NOT create** the "config.js" **file**. A connection to the command li
 
 ### Current effect:
 
-I edits all the files contained in the directory "/tmp/webappCreator/qml". All of the above parameters are included only in the "Main.qml" file. The rest of files do not need any special edition at the moment.
+It edits all the files contained in the directory "/tmp/webappCreator/qml". All of the above parameters are included only in the "Main.qml" file. The rest of files do not need any special edition at the moment.
 
 _**IT DOES NOT create ANY of the previous files**. You must create a connection with the command line to **make** the required webappCreator **directories** and the corresponding **files**._
 
