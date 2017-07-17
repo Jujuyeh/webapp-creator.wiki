@@ -140,7 +140,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
   - **UA**. Booleano, que en caso afirmativo, habilita la inclusión de un **USER_AGENT** personalizado.
 
-  - **audibleLinks**. Booleano que en caso afirmativo habilita sonidos en los enclaces.
+  - **audibleLinks**. Booleano que en caso afirmativo habilita sonidos en los enlaces.
 
 ### Efecto actual:
 
