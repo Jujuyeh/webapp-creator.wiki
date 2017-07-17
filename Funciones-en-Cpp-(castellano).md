@@ -90,7 +90,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
   Nótese que `--enable-back-foward` incluye `--enable-addressbar`.
 
-  - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp. Deben de ser ajenas al dominio de la URL principal.
+  - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp.
 
   - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orgen:
 
@@ -124,7 +124,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
   - **url**. URL de la web a capturar en la webapp. Solo debe contener el dominio (y subdominios si es el caso) de la web. NO se ha de escribir “http://” o “https://”.
 
-  - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp. Deben de ser ajenas al dominio de la URL principal.
+  - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp.
 
  - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orgen:
 
