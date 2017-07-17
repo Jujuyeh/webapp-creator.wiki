@@ -51,7 +51,7 @@ _**IT DOES NOT create** the "manifest.json" **file**. A connection to the comman
     - groups[24]. video_files_read
     - groups[25]. webview 
 
-    - **name**. Package name. Always in lowercase and excluding "com.ubuntu." at the beginning of the name.
+  - **name**. Package name. Always in lowercase and excluding "com.ubuntu." at the beginning of the name.
 
 ### Current effect:
 
