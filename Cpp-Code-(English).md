@@ -1,5 +1,16 @@
 # Webapp Creator library
 
+## noMail
+
+### Required data:
+
+  - **maint**. Developer or maintainer of the webapp.
+
+### Current effect:
+
+It deletes the maintainer email from **maint**.
+
+
 ## insertManifest
 
 ### Required data:
@@ -173,4 +184,14 @@ It creates all the necessary files and folders for the creation of the webapp. T
 
 ### Current effect:
 
-It generates the package "**name**.**maint**\_**version**\_armhf.click" and stores it under /tmp/webappCreator . 
+It generates the package "**name**.**maint**\_**version**\_armhf.click" and stores it under /tmp/webappCreator .
+
+## clearTmp
+
+### Required data:
+
+ _none_
+
+### Current effect:
+
+It deletes all files and folders under "/tmp/webappCreator". 
