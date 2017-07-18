@@ -204,7 +204,7 @@ Crea todos los archivos y carpetas necesarios para la creación de la webapp. So
 Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena bajo `/tmp/webappCreator`.
 
 
-## manifestEdit
+## clearTmp
 
 ### Parametros requeridos:
 
