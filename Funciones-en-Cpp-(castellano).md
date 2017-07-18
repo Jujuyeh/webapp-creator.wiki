@@ -1,5 +1,17 @@
 # Webapp Creator library
 
+## noMail
+
+### Parametros requeridos:
+
+  - **maint**. Desarrollador o mantenedor de la webapp.
+
+### Efecto actual:
+
+Elimina el correo del desarrollador de la variable **maint**.
+
+
+
 ## manifestEdit
 
 ### Parametros requeridos:
@@ -190,3 +202,14 @@ Crea todos los archivos y carpetas necesarios para la creación de la webapp. So
 ### Efecto actual:
 
 Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena bajo `/tmp/webappCreator`.
+
+
+## manifestEdit
+
+### Parametros requeridos:
+
+ _ninguno_
+
+### Efecto actual:
+
+Elimina todos los archivos generados en "/tmp/webappCreator", además del propio directorio.
