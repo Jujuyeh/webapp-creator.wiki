@@ -29,7 +29,7 @@ It deletes the maintainer email from **maint**.
 
 ### Current effect:
 
-It edits "/tmp/webappCreator/manifest.json", entering all the parameters mentioned above in their respective fields.
+It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/manifest.json", entering all the parameters mentioned above in their respective fields.
 
 _**IT DOES NOT create** the "manifest.json" **file**. A connection to the command line must be created to **make** both webappCreator directory and "manifest.json" **file**._
 
@@ -68,7 +68,7 @@ _**IT DOES NOT create** the "manifest.json" **file**. A connection to the comman
 
 ### Current effect:
 
-It edits "/tmp/webappCreator/**name**.apparmor", entering all the parameters mentioned above in their respective fields.
+It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor", entering all the parameters mentioned above in their respective fields.
 
 _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the command line must be created to **make** both webappCreator directory and "**name**.apparmor" **file**._
 
@@ -113,7 +113,7 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
 
 ### Current effect:
 
-It edits "/tmp/webappCreator/**name**.desktop", entering all the parameters mentioned above in their respective fields.
+It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop", entering all the parameters mentioned above in their respective fields.
 
 _**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the command line must be created to **make** both webappCreator **directory** and "**name**.desktop" **file**._
 
@@ -148,7 +148,7 @@ _**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the com
 
 ### Current effect:
 
-It edits "/tmp/webappCreator/config.js", entering all the parameters mentioned above in their respective fields.
+It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/config.js", entering all the parameters mentioned above in their respective fields.
 
 _**IT DOES NOT create** the "config.js" **file**. A connection to the command line must be created to **make** both webappCreator **directory** and "config.js" **file**._
 
@@ -162,7 +162,7 @@ _**IT DOES NOT create** the "config.js" **file**. A connection to the command li
 
 ### Current effect:
 
-It edits all the files contained in the directory "/tmp/webappCreator/qml". All of the above parameters are included only in the "Main.qml" file. The rest of files do not need any special edition at the moment.
+It edits all the files contained in the directory "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/qml". All of the above parameters are included only in the "Main.qml" file. The rest of files do not need any special edition at the moment.
 
 _**IT DOES NOT create ANY of the previous files**. You must create a connection with the command line to **make** the required webappCreator **directories** and the corresponding **files**._
 
@@ -196,4 +196,4 @@ It generates the package "**name**.**maint**\_**version**\_armhf.click" and stor
 
 ### Current effect:
 
-It deletes all files and folders under "/tmp/webappCreator". 
+It deletes all files and folders under "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/". 
