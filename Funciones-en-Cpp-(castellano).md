@@ -187,6 +187,8 @@ _**NO crea NINGUNO de los anteriores ficheros**. Se ha de crear una conexión co
 
   - **ogra**. Booleano que en caso afirmativo creará los archivos necesarios para una webapp de Ogra Container. En caso negativo, procederá a escribir archivos una webapp típica.
 
+  - **png**. Booleano que en caso afirmativo cambiará el nombre del icono PNG seleccionado a _**name**.png_. En caso negativo, cambia el nombre del icono SVG seleccionado a _**name**.svg_.
+
 ### Efecto actual:
 
 Crea todos los archivos y carpetas necesarios para la creación de la webapp. Son **archivos vacios**, a excepción de _Click.wav_ y _.excludes_. Se almacenan bajo `/temp`, por lo que son **archivos temporales**.
