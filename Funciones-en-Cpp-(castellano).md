@@ -31,7 +31,7 @@ Elimina el correo del desarrollador de la variable **maint**.
 
 ### Efecto actual:
 
-Edita “/tmp/webappCreator/manifest.json”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/manifest.json”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “manifest.json”._
 
@@ -74,7 +74,7 @@ _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la
 
 ### Efecto actual:
 
-Edita “/tmp/webappCreator/**name**.apparmor”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.apparmor”._
 
@@ -123,7 +123,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
 ### Efecto actual:
 
-Edita “/tmp/webappCreator/**name**.desktop”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.desktop”._
 
@@ -159,7 +159,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
 ### Efecto actual:
 
-Edita “/tmp/webappCreator/config.js”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/config.js”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “config.js”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “config.js”._
 
@@ -174,7 +174,7 @@ _**NO crea el fichero** “config.js”. Se ha de crear una conexión con la lin
 
 ### Efecto actual:
 
-Edita todos los ficheros contenidos en el directorio “/tmp/webappCreator/qml”. Todos los parametros anteriormente mencionados se incluyen tan solo en el archivo “Main.qml”. El resto de archivos no necesita nunguna edición especial de momento.
+Edita todos los ficheros contenidos en el directorio “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/qml”. Todos los parametros anteriormente mencionados se incluyen tan solo en el archivo “Main.qml”. El resto de archivos no necesita nunguna edición especial de momento.
 
 _**NO crea NINGUNO de los anteriores ficheros**. Se ha de crear una conexión con la linea de comandos para **crear tanto los directorios necesarios** webappCreator, **como los archivos correspondientes**._
 
@@ -214,4 +214,4 @@ Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena b
 
 ### Efecto actual:
 
-Elimina todos los archivos generados en "/tmp/webappCreator", además del propio directorio.
+Elimina todos los archivos generados en "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/", además del propio directorio.
