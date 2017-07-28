@@ -118,7 +118,7 @@ _**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the com
 
   - **alias**. Developer alias in lowercase and without spaces.
 
-  - **url** . URL of the web to capture in the webapp. It should only contain the domain (and subdomains if applicable) of the web. DO NOT to write "http://" or "https://".
+  - **url** . URL of the web to capture in the webapp. It should only contain the domain (and subdomains if applicable) of the web. It MUST NOT contain "http://" or "https://".
 
   - **subUrl1**, **subUrl2** and **subUrl3**. These are other URLs to which the webapp can access.
 
