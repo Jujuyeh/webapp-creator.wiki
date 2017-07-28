@@ -21,9 +21,9 @@
 
 ### Current effect:
 
-It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/manifest.json", entering all the parameters mentioned above in their respective fields.
+It edits `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/manifest.json`, entering all the parameters mentioned above in their respective fields.
 
-_**IT DOES NOT create** the "manifest.json" **file**. A connection to the command line must be created to **make** both webappCreator directory and "manifest.json" **file**._
+_**IT DOES NOT create** the "manifest.json" **file**. A connection to the command line must be created to **make** both webappCreator directory and "manifest.json" **file**. See **createFiles**._
 
 ## insertApparmor
 ### Required data:
@@ -60,9 +60,9 @@ _**IT DOES NOT create** the "manifest.json" **file**. A connection to the comman
 
 ### Current effect:
 
-It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor", entering all the parameters mentioned above in their respective fields.
+It edits `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor`, entering all the parameters mentioned above in their respective fields.
 
-_**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the command line must be created to **make** both webappCreator directory and "**name**.apparmor" **file**._
+_**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the command line must be created to **make** both webappCreator directory and "**name**.apparmor" **file**. See **createFiles**._
 
 ## insertDesktop
 ### Required data:
@@ -73,7 +73,7 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
 
   - **title**. Title or name of the webapp. It will appear in store and in the scope of Apps.
 
-  - **url** . URL of the web to capture in the webapp. It should only contain the domain (and subdomains if applicable) of the web. DO NOT to write "http://" or "https://".
+  - **url** . URL of the web to capture in the webapp. It should only contain the domain (and subdomains if applicable) of the web. It MUST NOT contain "http://" or "https://".
 
   - **arg** . Trigger table for the arguments. Its activation is validated by matching its corresponding table component to 1 (eg. arg[0] = 1 activates the --fullscreen argument). They follow this order:
     - arg[0]. `--fullscreen`
@@ -105,9 +105,9 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
 
 ### Current effect:
 
-It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop", entering all the parameters mentioned above in their respective fields.
+It edits `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop`, entering all the parameters mentioned above in their respective fields.
 
-_**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the command line must be created to **make** both webappCreator **directory** and "**name**.desktop" **file**._
+_**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the command line must be created to **make** both webappCreator **directory** and "**name**.desktop" **file**. See **createFiles**._
 
 
 ## insertConfig
@@ -140,9 +140,9 @@ _**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the com
 
 ### Current effect:
 
-It edits "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/config.js", entering all the parameters mentioned above in their respective fields.
+It edits `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/config.js`, entering all the parameters mentioned above in their respective fields.
 
-_**IT DOES NOT create** the "config.js" **file**. A connection to the command line must be created to **make** both webappCreator **directory** and "config.js" **file**._
+_**IT DOES NOT create** the "config.js" **file**. A connection to the command line must be created to **make** both webappCreator **directory** and "config.js" **file**. See **createFiles**._
 
 ## insertQML
 
@@ -154,9 +154,9 @@ _**IT DOES NOT create** the "config.js" **file**. A connection to the command li
 
 ### Current effect:
 
-It edits all the files contained in the directory "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/qml". All of the above parameters are included only in the "Main.qml" file. The rest of files do not need any special edition at the moment.
+It edits all the files contained in the directory `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/qml`. All of the above parameters are included only in the "Main.qml" file. The rest of files do not need any special edition at the moment.
 
-_**IT DOES NOT create ANY of the previous files**. You must create a connection with the command line to **make** the required webappCreator **directories** and the corresponding **files**._
+_**IT DOES NOT create ANY of the previous files**. You must create a connection with the command line to **make** the required webappCreator **directories** and the corresponding **files**. See **createFiles**._
 
 ## createFiles
 ### Required data:
@@ -169,7 +169,7 @@ _**IT DOES NOT create ANY of the previous files**. You must create a connection 
 
 ### Current effect:
 
-It creates all the necessary files and folders for the creation of the webapp. They are empty files, except for _Click.wav_ and _.excludes_. They are stored under /temp , so they are temporary files.
+It creates all the necessary files and folders for the creation of the webapp. They are empty files, except for _Click.wav_ and _.excludes_. They are stored under `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/` , so they are temporary files.
 
 ## genClick
 ### Required data:
@@ -178,7 +178,7 @@ It creates all the necessary files and folders for the creation of the webapp. T
 
 ### Current effect:
 
-It generates the package "**name**.**maint**\_**version**\_armhf.click" and stores it under /tmp/webappCreator .
+It generates the package "**name**.**maint**\_**version**\_armhf.click" and stores it under `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`.
 
 ## clearTmp
 
@@ -188,4 +188,4 @@ It generates the package "**name**.**maint**\_**version**\_armhf.click" and stor
 
 ### Current effect:
 
-It deletes all files and folders under "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/". 
+It deletes all files and folders under `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`. 
