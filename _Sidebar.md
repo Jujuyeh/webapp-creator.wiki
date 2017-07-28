@@ -1,0 +1,8 @@
+### [manifestEdit](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#manifestedit)
+### [apparmorEdit](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#apparmoredit)
+### [desktopEdit](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#desktopedit)
+### [configEdit](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#configedit)
+### [qmlEdit](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#qmledit)
+### [createFiles](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#createfiles)
+### [genClick](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#genclick)
+### [clearTmp](https://github.com/Jujuyeh/webapp-creator/wiki/libwebappcreator-(Castellano)#cleartmp)
