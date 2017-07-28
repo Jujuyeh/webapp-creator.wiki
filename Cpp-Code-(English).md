@@ -173,6 +173,8 @@ _**IT DOES NOT create ANY of the previous files**. You must create a connection 
 
   - **ogra**. Boolean. If true, it will create the necessary files for an Ogra Container webapp. If false, it will proceed to write typical webapp files. 
 
+  - **png**. Boolean. If true, it will change the selected PNG icon name to _**name**.png_. If false, it will change the selected SVG icon name to _**name**.svg_.
+
 ### Current effect:
 
 It creates all the necessary files and folders for the creation of the webapp. They are empty files, except for _Click.wav_ and _.excludes_. They are stored under /temp , so they are temporary files.
