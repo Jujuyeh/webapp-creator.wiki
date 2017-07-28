@@ -182,7 +182,7 @@ _**NO crea NINGUNO de los anteriores ficheros**. Se ha de crear una conexión co
 
 ### Efecto actual:
 
-Crea todos los archivos y carpetas necesarios para la creación de la webapp. Son **archivos vacios**, a excepción de _Click.wav_ y _.excludes_. Se almacenan bajo `/temp`, por lo que son **archivos temporales**.
+Crea todos los archivos y carpetas necesarios para la creación de la webapp. Son **archivos vacios**, a excepción de _Click.wav_ y _.excludes_. Se almacenan bajo `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`, por lo que son **archivos temporales**.
 
 
 ## genClick
@@ -194,7 +194,7 @@ Crea todos los archivos y carpetas necesarios para la creación de la webapp. So
 
 ### Efecto actual:
 
-Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena bajo `/tmp/webappCreator`.
+Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena bajo `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`.
 
 
 ## clearTmp
