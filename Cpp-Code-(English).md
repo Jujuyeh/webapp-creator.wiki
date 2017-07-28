@@ -1,15 +1,5 @@
 # Webapp Creator library
 
-## noMail
-
-### Required data:
-
-  - **maint**. Developer or maintainer of the webapp.
-
-### Current effect:
-
-It deletes the maintainer email from **maint**.
-
 
 ## insertManifest
 
@@ -22,6 +12,8 @@ It deletes the maintainer email from **maint**.
   - **title**. Title or name of the webapp. It will appear in store and in the scope of Apps.
 
   - **version**. Development version of the webapp.
+
+  - **alias**. Developer alias in lowercase and without spaces.
 
   - **maint**. Developer or maintainer of the webapp. 
 
@@ -124,7 +116,7 @@ _**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the com
 
   - **name**. Package name. Always in lowercase and excluding "com.ubuntu." at the beginning of the name.
 
-  - **maint**. Developer or maintainer of the webapp. 
+  - **alias**. Developer alias in lowercase and without spaces.
 
   - **url** . URL of the web to capture in the webapp. It should only contain the domain (and subdomains if applicable) of the web. DO NOT to write "http://" or "https://".
 
@@ -158,7 +150,7 @@ _**IT DOES NOT create** the "config.js" **file**. A connection to the command li
 
   - **name**. Package name. Always in lowercase and excluding "com.ubuntu." at the beginning of the name.
 
-  - **maint**. Developer or maintainer of the webapp. 
+  - **alias**. Developer alias in lowercase and without spaces.
 
 ### Current effect:
 
