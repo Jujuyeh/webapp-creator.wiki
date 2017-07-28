@@ -22,7 +22,7 @@
 
 ### Efecto actual:
 
-Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/manifest.json”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/manifest.json`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “manifest.json”. Consultar **createFiles**._
 
@@ -65,7 +65,7 @@ _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la
 
 ### Efecto actual:
 
-Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.apparmor”. Consultar **createFiles**._
 
@@ -81,7 +81,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
   - **title**. Título o nombre de la webapp. Aparecerá en tienda y en la scope de Apps.
 
-  - **url**. URL de la web a capturar en la webapp. Solo debe contener el dominio (y subdominios si es el caso) de la web. NO se ha de escribir “http://” o “https://”.
+  - **url**. URL de la web a capturar en la webapp. Solo debe contener el dominio (y subdominios si es el caso) de la web. NO ha de contener “http://” o “https://”.
 
   - **arg**. Vector de activación para los argumentos. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. arg[0]=1 activa el argumento `--fullscreen`). Siguen este orden:
 
@@ -114,7 +114,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
 ### Efecto actual:
 
-Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.desktop”. Consultar **createFiles**._
 
@@ -128,7 +128,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
   - **alias**. Apodo del desarrollador en minusculas y sin espacios.
 
-  - **url**. URL de la web a capturar en la webapp. Solo debe contener el dominio (y subdominios si es el caso) de la web. NO se ha de escribir “http://” o “https://”.
+  - **url**. URL de la web a capturar en la webapp. Solo debe contener el dominio (y subdominios si es el caso) de la web. NO ha de contener “http://” o “https://”.
 
   - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp.
 
@@ -150,7 +150,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
 ### Efecto actual:
 
-Edita “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/config.js”, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/config.js`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “config.js”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “config.js”. Consultar **createFiles**._
 
@@ -165,7 +165,7 @@ _**NO crea el fichero** “config.js”. Se ha de crear una conexión con la lin
 
 ### Efecto actual:
 
-Edita todos los ficheros contenidos en el directorio “/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/qml”. Todos los parametros anteriormente mencionados se incluyen tan solo en el archivo “Main.qml”. El resto de archivos no necesita nunguna edición especial de momento.
+Edita todos los ficheros contenidos en el directorio `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/qml`. Todos los parametros anteriormente mencionados se incluyen tan solo en el archivo “Main.qml”. El resto de archivos no necesita nunguna edición especial de momento.
 
 _**NO crea NINGUNO de los anteriores ficheros**. Se ha de crear una conexión con la linea de comandos para **crear tanto los directorios necesarios** webappCreator, **como los archivos correspondientes**. Consultar **createFiles**._
 
@@ -205,4 +205,4 @@ Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena b
 
 ### Efecto actual:
 
-Elimina todos los archivos generados en "/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/", además del propio directorio.
+Elimina todos los archivos generados en `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`, además del propio directorio.
