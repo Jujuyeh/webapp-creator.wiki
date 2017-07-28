@@ -1,16 +1,5 @@
 # Módulo de biblioteca de Webapp Creator
 
-## noMail
-
-### Parametros requeridos:
-
-  - **maint**. Desarrollador o mantenedor de la webapp.
-
-### Efecto actual:
-
-Elimina el correo del desarrollador de la variable **maint**.
-
-
 
 ## manifestEdit
 
@@ -23,6 +12,8 @@ Elimina el correo del desarrollador de la variable **maint**.
   - **title**. Título o nombre de la webapp. Aparecerá en tienda y en la scope de Apps.
 
   - **version**. Versión de desarrollo de la webapp.
+
+  - **alias**. Apodo del desarrollador en minusculas y sin espacios.
 
   - **maint**. Desarrollador o mantenedor de la webapp.
 
@@ -135,7 +126,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
   - **name**. Nombre del paquete. Siempre en minúsculas y excluyendo “com.ubuntu.” al inicio del propio nombre.
 
-  - **maint**. Desarrollador o mantenedor de la webapp.
+  - **alias**. Apodo del desarrollador en minusculas y sin espacios.
 
   - **url**. URL de la web a capturar en la webapp. Solo debe contener el dominio (y subdominios si es el caso) de la web. NO se ha de escribir “http://” o “https://”.
 
@@ -170,7 +161,7 @@ _**NO crea el fichero** “config.js”. Se ha de crear una conexión con la lin
 
   - **name**. Nombre del paquete. Siempre en minúsculas y excluyendo “com.ubuntu.” al inicio del propio nombre.
 
-  - **maint**. Desarrollador o mantenedor de la webapp.
+  - **alias**. Apodo del desarrollador en minusculas y sin espacios.
 
 ### Efecto actual:
 
