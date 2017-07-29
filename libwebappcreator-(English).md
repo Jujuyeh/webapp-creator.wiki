@@ -189,3 +189,58 @@ It generates the package "**name**.**maint**\_**version**\_armhf.click" and stor
 ### Current effect:
 
 It deletes all files and folders under `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`. 
+
+
+## lowercase
+
+### Required data:
+
+  - **word**. A char string.
+
+### Current effect:
+
+It returns `true` if **word** contains only lowercase characters.
+
+
+## interger
+
+### Required data:
+
+  - **word**. A char string.
+
+### Current effect:
+
+It returns `true` if **word** contains only dots and numbers.
+
+
+## email
+
+### Required data:
+
+  - **word**. A char string.
+
+### Current effect:
+
+It returns `true` if **word** contains one `@` and at least one dot.
+
+
+## URL
+
+### Required data:
+
+  - **word**. A char string.
+
+### Current effect:
+
+It returns `true` if **word** contains at least one dot.
+
+
+## noHttp
+
+### Required data:
+
+  - **word**. A char string.
+
+### Current effect:
+
+It returns `true` if **word** DOES NOT start with "http".
