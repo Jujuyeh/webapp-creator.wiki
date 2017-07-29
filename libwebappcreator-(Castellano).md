@@ -247,7 +247,7 @@ Devuelve `true` si **word** contiene una arroba y al menos un punto.
 
   - **word**. Una cadena de carácteres.
 
-## Efecto actual:
+### Efecto actual:
 
 Devuelve `true` si **word** contiene al menos un punto.
 
@@ -258,6 +258,6 @@ Devuelve `true` si **word** contiene al menos un punto.
 
   - **word**. Una cadena de carácteres.
 
-## Efecto actual:
+### Efecto actual:
 
 Devuelve `true` si **word** NO empieza con "http".
