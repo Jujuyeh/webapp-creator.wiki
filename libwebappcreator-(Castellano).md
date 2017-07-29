@@ -206,3 +206,58 @@ Genera el paquete "**name**.**maint**\_**version**\_armhf.click" y lo almacena b
 ### Efecto actual:
 
 Elimina todos los archivos generados en `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`, además del propio directorio.
+
+
+## lowercase
+
+### Parametros requeridos:
+
+  - **word**. Una cadena de carácteres.
+
+### Efecto actual:
+
+Devuelve `true` si **word** contiene solo minúsculas.
+
+
+## interger
+
+### Parametros requeridos:
+
+  - **word**. Una cadena de carácteres.
+
+### Efecto actual:
+
+Devuelve `true` si **word** contiene solo números o puntos.
+
+
+## email
+
+### Parametros requeridos:
+
+  - **word**. Una cadena de carácteres.
+
+### Efecto actual:
+
+Devuelve `true` si **word** contiene una arroba y al menos un punto.
+
+
+## URL
+
+### Parametros requeridos:
+
+  - **word**. Una cadena de carácteres.
+
+## Efecto actual:
+
+Devuelve `true` si **word** contiene al menos un punto.
+
+
+## noHttp
+
+### Parametros requeridos:
+
+  - **word**. Una cadena de carácteres.
+
+## Efecto actual:
+
+Devuelve `true` si **word** NO empieza con "http".
