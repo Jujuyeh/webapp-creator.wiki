@@ -180,6 +180,8 @@ _**NO crea NINGUNO de los anteriores ficheros**. Se ha de crear una conexión co
 
   - **png**. Booleano que en caso afirmativo cambiará el nombre del icono PNG seleccionado a _**name**.png_. En caso negativo, cambia el nombre del icono SVG seleccionado a _**name**.svg_.
 
+  - **selIcon**. Booleano que en caso afirmativo procederá a renombrar el icono seleccionado. En caso negativo, empleará un icono generico en formato SVG.
+
 ### Efecto actual:
 
 Crea todos los archivos y carpetas necesarios para la creación de la webapp. Son **archivos vacios**, a excepción de _Click.wav_ y _.excludes_. Se almacenan bajo `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/`, por lo que son **archivos temporales**.
