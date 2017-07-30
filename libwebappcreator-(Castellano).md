@@ -240,7 +240,7 @@ Devuelve `true` si **word** contiene solo números o puntos.
 
 ### Efecto actual:
 
-Devuelve `true` si **word** contiene una arroba y al menos un punto.
+Devuelve `true` si **word** es un email válido.
 
 
 ## URL
@@ -251,7 +251,7 @@ Devuelve `true` si **word** contiene una arroba y al menos un punto.
 
 ### Efecto actual:
 
-Devuelve `true` si **word** contiene al menos un punto.
+Devuelve `true` si **word** es un URL válido.
 
 
 ## noHttp
