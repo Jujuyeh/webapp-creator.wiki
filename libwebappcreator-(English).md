@@ -223,7 +223,7 @@ It returns `true` if **word** contains only dots and numbers.
 
 ### Current effect:
 
-It returns `true` if **word** contains one `@` and at least one dot.
+It returns `true` if **word** is a valid email.
 
 
 ## URL
@@ -234,7 +234,7 @@ It returns `true` if **word** contains one `@` and at least one dot.
 
 ### Current effect:
 
-It returns `true` if **word** contains at least one dot.
+It returns `true` if **word** is a valid URL.
 
 
 ## noHttp
