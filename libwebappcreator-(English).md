@@ -167,6 +167,8 @@ _**IT DOES NOT create ANY of the previous files**. You must create a connection 
 
   - **png**. Boolean. If true, it will change the selected PNG icon name to _**name**.png_. If false, it will change the selected SVG icon name to _**name**.svg_.
 
+  - **selIcon**. Boolean. If true, it will proceed to rename the selected icon. If false, it will use a generic SVG icon.
+
 ### Current effect:
 
 It creates all the necessary files and folders for the creation of the webapp. They are empty files, except for _Click.wav_ and _.excludes_. They are stored under `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/` , so they are temporary files.
