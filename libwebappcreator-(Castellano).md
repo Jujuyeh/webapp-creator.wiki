@@ -32,7 +32,7 @@ _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la
 
 ### Parametros requeridos:
 
-  - **groups**. Vector de activación para los permisos. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. groups[9]=1 activa los permisos de historial). Se organizan alfabéticamente:
+  - **groups**. Vector de activación para los permisos. Su activación se valida igualando su componente de vector correspondiente al carácter '1' (Ej. groups[9] = '1' activa los permisos de historial). Se organizan alfabéticamente:
 
     - groups[0]. accounts
     - groups[1]. audio
@@ -83,7 +83,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
   - **url**. URL de la web a capturar en la webapp. Solo debe contener el dominio (y subdominios si es el caso) de la web. NO ha de contener “http://” o “https://”.
 
-  - **arg**. Vector de activación para los argumentos. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. arg[0]=1 activa el argumento `--fullscreen`). Siguen este orden:
+  - **arg**. Vector de activación para los argumentos. Su activación se valida igualando su componente de vector correspondiente al carácter '1' (Ej. arg[0] = '1' activa el argumento `--fullscreen`). Siguen este orden:
 
     - arg[0]. `--fullscreen`
     - arg[1]. `--accountProvider=PROVIDER`
@@ -98,7 +98,7 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
   - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp.
 
-  - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orden:
+  - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente al carácter '1' (Ej. urls[1] = '1' activa subUrl2). Siguen este orden:
 
     - urls[0]. subUrl1
     - urls[1]. subUrl2
@@ -132,7 +132,7 @@ _**NO crea el fichero** “**name**.desktop”. Se ha de crear una conexión con
 
   - **subUrl1, subUrl2 y subUrl3**. Son otras URLs a las que puede acceder a la webapp.
 
- - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente a 1 (Ej. Urls[1] activa subUrl2). Siguen este orden:
+ - **urls**. Vector de activación para las subURLs. Su activación se valida igualando su componente de vector correspondiente al carácter '1' (Ej. urls[1] = '1' activa subUrl2). Siguen este orden:
 
     - urls[0]. subUrl1
     - urls[1]. subUrl2
