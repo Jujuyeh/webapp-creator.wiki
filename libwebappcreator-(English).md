@@ -28,7 +28,7 @@ _**IT DOES NOT create** the "manifest.json" **file**. A connection to the comman
 ## insertApparmor
 ### Required data:
 
-  - **groups** . Trigger table for permissions. Its activation is validated by matching its corresponding table component to 1 (eg. groups[9] = 1 activates history permissions). They are organized alphabetically:
+  - **groups** . Trigger table for permissions. Its activation is validated by matching its corresponding table component to character '1' (eg. groups[9] = '1' activates history permissions). They are organized alphabetically:
     - groups[0]. accounts
     - groups[1]. audio
     - groups[2]. calendar
@@ -75,7 +75,7 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
 
   - **url** . URL of the web to capture in the webapp. It should only contain the domain (and subdomains if applicable) of the web. It MUST NOT contain "http://" or "https://".
 
-  - **arg** . Trigger table for the arguments. Its activation is validated by matching its corresponding table component to 1 (eg. arg[0] = 1 activates the --fullscreen argument). They follow this order:
+  - **arg** . Trigger table for the arguments. Its activation is validated by matching its corresponding table component to character '1' (eg. arg[0] = '1' activates the --fullscreen argument). They follow this order:
     - arg[0]. `--fullscreen`
     - arg[1]. `--accountProvider=PROVIDER`
     - arg[2]. `--accountSwitcher`
@@ -89,7 +89,7 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
 
   - **subUrl1**, **subUrl2** and **subUrl3**. These are other URLs to which the webapp can access.
 
-  - **urls**. Activation vector for subURLs. Its activation is validated by equating its vector component corresponding to 1 (eg. Urls[1]=1 active subUrl2). They follow this order:
+  - **urls**. Activation vector for subURLs. Its activation is validated by equating its vector component corresponding to character '1' (eg. urls[1] = '1' activates subUrl2). They follow this order:
 
     - urls[0]. subUrl1
     - urls[1]. subUrl2
@@ -122,7 +122,7 @@ _**IT DOES NOT create** the "**name**.desktop" **file**. A connection to the com
 
   - **subUrl1**, **subUrl2** and **subUrl3**. These are other URLs to which the webapp can access.
 
-  - **urls**. Activation vector for subURLs. Its activation is validated by equating its vector component corresponding to 1 (eg. Urls[1]=1 active subUrl2). They follow this order:
+  - **urls**. Activation vector for subURLs. Its activation is validated by equating its vector component corresponding to character '1' (eg. urls[1] = '1' activates subUrl2). They follow this order:
 
     - urls[0]. subUrl1
     - urls[1]. subUrl2
