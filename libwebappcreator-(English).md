@@ -84,6 +84,7 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
     - arg[5]. `--user-agent-string=USER_AGENT`
     - arg[6]. `--enable-back-foward`
     - arg[7]. `--enable-addressbar `
+    - arg[8]. `--open-external-url-in-overlay`
 
     Note that `--enable-back-foward` includes `--enable-addressbar`.
 
