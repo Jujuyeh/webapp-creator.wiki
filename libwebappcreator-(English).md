@@ -58,11 +58,13 @@ _**IT DOES NOT create** the "manifest.json" **file**. A connection to the comman
 
   - **name**. Package name. Always in lowercase and excluding "com.ubuntu." at the beginning of the name.
 
+  - **ogra**. Boolean. If true, it will write an Ogra Container "app.json" file. If false, it will write the "**name**.apparmor" file of a typical webapp. 
+
 ### Current effect:
 
-It edits `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor`, entering all the parameters mentioned above in their respective fields.
+It edits `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor` or `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/app.json`, entering all the parameters mentioned above in their respective fields.
 
-_**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the command line must be created to **make** both webappCreator directory and "**name**.apparmor" **file**. See **createFiles**._
+_**IT DOES NOT create** "**name**.apparmor" or "app.son" **files**. A connection to the command line must be created to **make** both webappCreator directory and **the files**. See **createFiles**._
 
 ## insertDesktop
 ### Required data:
