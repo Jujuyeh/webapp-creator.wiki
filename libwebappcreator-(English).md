@@ -104,6 +104,8 @@ _**IT DOES NOT create** the "**name**.apparmor" **file**. A connection to the co
 
   - **ogra**. Boolean. If true, it will write an Ogra Container "**name**.desktop" file. If false, it will write the "**name**.desktop" file of a typical webapp. 
 
+  - **png**. Boolean. If true, it will set a PNG image as icon. If false, is will set a SVG image.
+
 ### Current effect:
 
 It edits `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop`, entering all the parameters mentioned above in their respective fields.
