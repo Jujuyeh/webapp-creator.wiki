@@ -67,7 +67,7 @@ _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la
 
 ### Efecto actual:
 
-Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
+Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor` o `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/app.json`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
 _**NO crea el fichero** “**name**.apparmor” ni el fichero "app.json". Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como los archivos**. Consultar **createFiles**._
 
