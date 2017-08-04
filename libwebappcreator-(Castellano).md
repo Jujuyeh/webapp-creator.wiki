@@ -113,6 +113,8 @@ _**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión co
 
   - **ogra**. Booleano que en caso afirmativo escribirá un archivo “**name**.desktop” de Ogra Container. En caso negativo, procederá a escribir el archivo “**name**.desktop” de una webapp típica.
 
+  - **png**. Booleano que en caso afirmativo escogerá una imagen PNG como icono. En caso negativo, escogerá una imagen SVG para el mismo uso.
+
 ### Efecto actual:
 
 Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.desktop`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
