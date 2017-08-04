@@ -63,11 +63,13 @@ _**NO crea el fichero** “manifest.json”. Se ha de crear una conexión con la
 
   - **name**. Nombre del paquete. Siempre en minúsculas y excluyendo “com.ubuntu.” al inicio del propio nombre.
 
+  - **ogra**. Booleano que en caso afirmativo escribirá un archivo “app.json” de Ogra Container. En caso negativo, procederá a escribir el archivo “**name**.apparmor” de una webapp típica.
+
 ### Efecto actual:
 
 Edita `/home/phablet/.cache/webapp-creator.jujuyeh/webappCreator/**name**.apparmor`, introduciendo todas los parametros anteriormente mencionados en sus respectivos campos.
 
-_**NO crea el fichero** “**name**.apparmor”. Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como el archivo** “**name**.apparmor”. Consultar **createFiles**._
+_**NO crea el fichero** “**name**.apparmor” ni el fichero "app.json". Se ha de crear una conexión con la linea de comandos para **crear tanto el directorio** webappCreator, **como los archivos**. Consultar **createFiles**._
 
 
 
