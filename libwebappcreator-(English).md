@@ -251,3 +251,14 @@ It returns `true` if **word** is a valid URL.
 ### Current effect:
 
 It returns `true` if **word** DOES NOT start with "http".
+
+
+## validImage
+
+### Required data:
+
+  - **word**. A char string.
+
+### Current effect:
+
+It returns `true` if **word** it ends with [sS][vV][gG] or [pP][nN][gG].
