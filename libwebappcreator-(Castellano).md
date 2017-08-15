@@ -268,3 +268,14 @@ Devuelve `true` si **word** es un URL válido.
 ### Efecto actual:
 
 Devuelve `true` si **word** NO empieza con "http".
+
+
+## validImage
+
+### Parametros requeridos:
+
+  - **word**. Una cadena de carácteres.
+
+### Efecto actual:
+
+Devuelve `true` si **word** termina en [sS][vV][gG] o [pP][nN][gG].
