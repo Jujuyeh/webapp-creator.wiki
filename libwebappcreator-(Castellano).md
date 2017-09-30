@@ -279,7 +279,7 @@ Devuelve `true` si **word** NO empieza con "http".
 
 ### Efecto actual:
 
-Devuelve true si **word** tiene al menos dos carácteres.
+Devuelve `true` si **word** tiene al menos dos carácteres.
 
 
 ## validImage
