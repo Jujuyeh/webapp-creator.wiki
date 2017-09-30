@@ -253,6 +253,18 @@ It returns `true` if **word** is a valid URL.
 It returns `true` if **word** DOES NOT start with "http".
 
 
+## validName
+
+
+### Required data:
+
+  - **word**. A char string.
+
+### Current effect:
+
+It returns `true` if **word** is at least two characters long.
+
+
 ## validImage
 
 ### Required data:
