@@ -270,6 +270,18 @@ Devuelve `true` si **word** es un URL válido.
 Devuelve `true` si **word** NO empieza con "http".
 
 
+
+## validName
+
+### Parametros requeridos:
+
+  - **word**. Una cadena de carácteres.
+
+### Efecto actual:
+
+Devuelve true si **word** tiene al menos dos carácteres.
+
+
 ## validImage
 
 ### Parametros requeridos:
